@@ -1,0 +1,10 @@
+{
+  "mode": 12,
+  "dur": 118503442,
+  "aux": 4190808,
+  "archive": 122694259,
+  "decoder": 509628,
+  "total": 123203887,
+  "archive_sha256": "39e58406c73954a3936e63c6d116cb0e6a0080df81817df23ae4516671f606ad",
+  "decoder_sha256": "582711d008c3cedbf3ca7e1f11c896f2788a31808f70344300e10f02327d73b3"
+}

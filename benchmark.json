@@ -1,0 +1,53 @@
+{
+  "program": "ZiYor Census PPM",
+  "version": "1.0.0",
+  "dataset": "enwik9",
+  "input_bytes": 1000000000,
+  "input_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "score": {
+    "mode": 12,
+    "dur": 118503442,
+    "aux": 4190808,
+    "archive": 122694259,
+    "decoder": 509628,
+    "total": 123203887,
+    "archive_sha256": "39e58406c73954a3936e63c6d116cb0e6a0080df81817df23ae4516671f606ad",
+    "decoder_sha256": "582711d008c3cedbf3ca7e1f11c896f2788a31808f70344300e10f02327d73b3"
+  },
+  "reference_ppm_bytes": 127783295,
+  "improvement_bytes": 4579408,
+  "decoder_runs": [
+    {
+      "name": "cold-one",
+      "bytes": 1000000000,
+      "sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+      "cmp": 0
+    },
+    {
+      "name": "cold-two",
+      "bytes": 1000000000,
+      "sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+      "cmp": 0
+    },
+    {
+      "name": "repeat",
+      "bytes": 1000000000,
+      "sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+      "cmp": 0
+    }
+  ],
+  "fresh_encoder_archive": {
+    "bytes": 122694259,
+    "sha256": "39e58406c73954a3936e63c6d116cb0e6a0080df81817df23ae4516671f606ad",
+    "cmp": 0
+  },
+  "hardware": "Intel Xeon Platinum 8470Q, x86-64",
+  "environment": "Ubuntu 22.04, 64-bit Wine 6.0.3",
+  "full_restore_seconds": [
+    1792,
+    1785,
+    1728
+  ],
+  "main_encode_seconds": 1383.94,
+  "main_encode_peak_rss_kib": 11960848
+}
